@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>坦克大战 - Battle City</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-wrapper">
+  <div id="hud">
+    <div class="hud-item">得分: <span id="score">0</span></div>
+    <div class="hud-item">生命: <span id="lives">3</span></div>
+    <div class="hud-item">敌人: <span id="enemies">20</span></div>
+    <div class="hud-item">关卡: <span id="level">1</span></div>
+    <div id="hud-controls">
+      <p><strong>操作说明</strong></p>
+      <p>↑↓←→ / WASD 移动</p>
+      <p>空格 / J 射击</p>
+      <p>P 暂停</p>
+    </div>
+  </div>
+  <canvas id="gameCanvas" width="520" height="520"></canvas>
+</div>
+<div id="overlay" class="hidden">
+  <div id="overlay-content">
+    <h1 id="overlay-title">坦克大战</h1>
+    <p id="overlay-msg">按 Enter 开始游戏</p>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
