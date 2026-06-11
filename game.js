@@ -55,7 +55,7 @@ const ENEMY_SPAWN = [
   { x: 480, y: 10 },
 ];
 
-const PLAYER_SPAWN = { x: 140, y: 470 };
+const PLAYER_SPAWN = { x: 80, y: 480 };
 
 // -------- Canvas --------
 const canvas = document.getElementById('gameCanvas');
